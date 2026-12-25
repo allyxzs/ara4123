@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c2d12"/>
+      <stop offset="1" stop-color="#2a0a02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g fill="#ffffff" opacity="0.92">
+    <ellipse cx="1010" cy="185" rx="105" ry="62"/>
+    <circle cx="1095" cy="132" r="34"/>
+    <circle cx="1118" cy="102" r="20"/>
+    <circle cx="1078" cy="98" r="18"/>
+    <circle cx="1118" cy="102" r="10" fill="#f5c2a0"/>
+    <circle cx="1078" cy="98" r="9" fill="#f5c2a0"/>
+    <circle cx="1108" cy="126" r="6" fill="#2a0a02"/>
+    <ellipse cx="1128" cy="150" rx="10" ry="7" fill="#f5c2a0"/>
+    <path d="M910 210 Q830 230 805 175" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <text x="70" y="135" font-family="system-ui, sans-serif" font-size="58" font-weight="700" fill="#ffffff">ARA 4123 · Chronicler · Pet Rodents</text>
+  <text x="72" y="195" font-family="system-ui, sans-serif" font-size="30" fill="#fed7aa">Crystal core · local-first · EN/PT/ES</text>
+</svg>
